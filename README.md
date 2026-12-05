@@ -72,3 +72,12 @@
 - [x] 完成 DATA_REPORT.md 期中考報告。
 - [x] 完成 AI_USAGE.md AI 協作紀錄。
 - [x] 完成 09_midterm_chunks.ipynb 並保留執行結果。
+## Week 10：關鍵字檢索
+
+- 完成 TF-IDF 與 BM25 關鍵字檢索。
+- 完成 TODO 1、TODO 2。
+- BM25 1-B 檢查通過，回傳前三名並依分數排序。
+- 執行 `10_setup.ipynb` 與 `10_vector_similarity.ipynb`。
+- 使用 Week 08 清理後的校規 Chunks。
+- Week 11 將接續完成語意檢索與比較。
+
