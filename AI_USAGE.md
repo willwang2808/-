@@ -81,3 +81,12 @@ AI 可以快速提供統計程式、分析方向及正則表示式修改建議�
 - First attempt successful: No; placeholders and script errors required fixes.
 - Verification: entire notebook executed without saved errors; comparison JSON validated.
 - hit@3: TF-IDF 40%, BM25 50%, Dense 80%.
+
+
+## Week 12: AI Usage Record
+
+- Work: fixed-size chunking, vector indexing, hit@k evaluation and four-strategy comparison.
+- AI help: TODO code completion guidance, error checks, notebook execution and documentation.
+- First try successful? No. The download path initially failed; fixed with archive discovery.
+- Verification: notebook executed with zero errors; JSON checked against actual results; reflections recorded in the teacher cell.
+- Improvement: validate input paths, TODO cells and expected artifacts before running expensive embeddings.

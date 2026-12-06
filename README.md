@@ -88,3 +88,23 @@
 - 10 questions x 3 methods; hit@3: TF-IDF 40%, BM25 50%, Dense 80%.
 - Notebook outputs and `week10_retrieval_comparison.json` saved.
 - Three reflection answers included in the notebook.
+
+
+## Week 12: Chunking Strategies & Vector Index
+
+- [x] Re-chunk nine original Markdown files with teacher src/rechunk_v2.py (C, D).
+- [x] Fixed-size chunks, 500 characters with 100-character overlap (B).
+- [x] BGE vector retrieval index and automatic evaluation.
+- [x] Compare hit@1, hit@3, hit@5 across 24 teacher questions.
+- [x] Two new questions with source evidence and A/B/D ranks.
+- [x] Three reflections in teacher notebook.
+- [x] JSON: week12_retrieval_eval.json.
+
+| Strategy | hit@1 | hit@3 | hit@5 | Max Top-5 chars |
+|---|---:|---:|---:|---:|
+| A | 67% | 75% | 79% | 13,405 |
+| B | 38% | 67% | 83% | 2,500 |
+| C | 50% | 67% | 83% | 2,015 |
+| D | 54% | 71% | 88% | 1,832 |
+
+Conclusion: A leads at hit@1 and hit@3, but D has higher hit@5 and a smaller Top-5 text budget.

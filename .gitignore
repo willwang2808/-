@@ -50,3 +50,18 @@ data/processed/*
 .venv311/
 backups/
 data/interim/
+
+# Week 10 local embedding models
+/models/
+/data/processed_v2/
+/.env
+/.env.*
+/course_materials/
+
+# Week 10：模型與向量檔不上傳
+models/
+data/embeddings/
+
+# Week 12
+data/processed_v2/
+data/processed_v2_800/
