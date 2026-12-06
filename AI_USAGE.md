@@ -73,3 +73,11 @@ AI 可以快速提供統計程式、分析方向及正則表示式修改建議�
 - **我如何驗證**：實際執行 Notebook，確認老師的 1-B 檢查顯示完成，並確認沒有執行錯誤。
 - **下次改進**：先完成 TODO，再執行整份程式，避免因為未填寫的內容中斷。
 
+
+## Week 11 語意檢索與比較
+
+- 我完成的內容: Cosine, Dense retrieval, 30 Top-3 assessments, 2 custom questions, and reflections.
+- AI assistance: code debugging, evidence review, and output validation.
+- First attempt successful: No; placeholders and script errors required fixes.
+- Verification: entire notebook executed without saved errors; comparison JSON validated.
+- hit@3: TF-IDF 40%, BM25 50%, Dense 80%.

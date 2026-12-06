@@ -81,3 +81,10 @@
 - 使用 Week 08 清理後的校規 Chunks。
 - Week 11 將接續完成語意檢索與比較。
 
+
+## Week 11 語意檢索與比較
+
+- Cosine similarity and BGE Dense retrieval (TODO 3-7).
+- 10 questions x 3 methods; hit@3: TF-IDF 40%, BM25 50%, Dense 80%.
+- Notebook outputs and `week10_retrieval_comparison.json` saved.
+- Three reflection answers included in the notebook.
