@@ -90,3 +90,6 @@ AI 可以快速提供統計程式、分析方向及正則表示式修改建議�
 - First try successful? No. The download path initially failed; fixed with archive discovery.
 - Verification: notebook executed with zero errors; JSON checked against actual results; reflections recorded in the teacher cell.
 - Improvement: validate input paths, TODO cells and expected artifacts before running expensive embeddings.
+
+### Week 14: RAG Pipeline
+使用 AI 協助完成 retrieve、build_prompt、rag 的程式填寫、除錯，以及整理實際測試結果與反思文字。11題與3題自訂測試的模型回答均為本人環境實際執行所得；最終引用內容應以正式校規原文核對。

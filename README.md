@@ -108,3 +108,11 @@
 | D | 54% | 71% | 88% | 1,832 |
 
 Conclusion: A leads at hit@1 and hit@3, but D has higher hit@5 and a smaller Top-5 text budget.
+
+### Week 14: RAG Pipeline
+- [x] 檢索 R：Week12 策略 D，前5名條文
+- [x] 提示 A：中文 embed_text
+- [x] 生成 G：Groq 回答及條文引用
+- [x] 11題測試：有答案 5/8；無答案 3/3 說找不到
+- [x] 3題自訂問題及人工查證
+- [ ] Streamlit 網頁（自學，另行完成）
